@@ -30,7 +30,8 @@ Ogre_INSTALL_DOCS
 Ogre_INSTALL_PDB
 Ogre_INSTALL_SAMPLES
 Ogre_INSTALL_TOOLS
-- re click "configure"
+- re click "configure"   
+- click "generate", open the solution in Visual studio, and build in release mode
 
 Android:
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
