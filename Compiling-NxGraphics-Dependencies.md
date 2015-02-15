@@ -18,7 +18,19 @@ Windows:
 - once compilation succeeded, right click "install" project then build, this will copy required files.
 - copy ogredeps folder to NxGraphicsDeps/src/Ogre/
 - open NxGraphicsDeps folder with cmake gui, click "configure".
-
+- in cmake gui, goto the attribute OGRE_DEPENDENCIES_DIR, and copy the path to your ogredeps folder.
+- re click "configure"
+- untick  
+BUILD_CURL_EXE
+BUILD_CURL_TESTS
+Ogre_BUILD_SAMPLES
+Ogre_BUILD_RENDERSYSTEM_D3D11
+Ogre_BUILD_TOOLS
+Ogre_INSTALL_DOCS
+Ogre_INSTALL_PDB
+Ogre_INSTALL_SAMPLES
+Ogre_INSTALL_TOOLS
+- re click "configure"
 
 Android:
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
