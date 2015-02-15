@@ -20,6 +20,7 @@ Windows:
 - open NxGraphicsDeps folder with cmake gui, click "configure".
 - in cmake gui, goto the attribute OGRE_DEPENDENCIES_DIR, and copy the path to your ogredeps folder.
 - re click "configure"
+- tick BUILD_CURL_STATIC   
 - untick  
 BUILD_CURL_EXE
 BUILD_CURL_TESTS
