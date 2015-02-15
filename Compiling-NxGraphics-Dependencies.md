@@ -14,5 +14,8 @@ Windows:
 - decompress the file, and open folder with cmake gui, click "configure"
 - if you are missing dinput8.lib, you should download the windows kit.
 - click generate, then open OGREDEPS.sln in Visual Studio, choose "Release", then build.
+- once compilation succeeded, right click "install" project then build, this will copy required files.
+
+
 Android:
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
