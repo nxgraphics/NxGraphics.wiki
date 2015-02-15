@@ -1,7 +1,9 @@
-COMPILATION
+COMPILATION ON WINDOWS ( Targeting Windows or Android )
 =============
 
-You will need CMake (http://www.cmake.org). 
+You will need 
+- CMake (http://www.cmake.org). 
+- Microsoft Visual Studio 2012
 
 1. download latest NxGraphics source dependencies package : [here](https://github.com/nxgraphics/NxGraphics/releases)
 2. unpack NxGraphicsDeps
