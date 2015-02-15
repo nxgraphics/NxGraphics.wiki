@@ -10,7 +10,7 @@ You will need
 the path should look like NxGraphicsDeps/src/Ogre/OgreMain   
 
 Windows:
-- download Ogre3D dependencies : [here](https://bitbucket.org/cabalistic/ogredeps)  
+- download Ogre3D dependencies : [here](https://bitbucket.org/cabalistic/ogredeps/downloads)  
 
 Android:
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
