@@ -5,7 +5,8 @@ You will need CMake (http://www.cmake.org).
 
 1. download latest NxGraphics source dependencies package : [here](https://github.com/nxgraphics/NxGraphics/releases)
 2. unpack NxGraphicsDeps
-3. copy Ogre3D source (1.9) to NxGraphicsDeps/src/Ogre  
+3. copy Ogre3D source (1.9) to NxGraphicsDeps/src/Ogre 
+ 
 Windows:
 - download Ogre3D dependencies : [here](https://bitbucket.org/cabalistic/ogredeps)  
 Android:
