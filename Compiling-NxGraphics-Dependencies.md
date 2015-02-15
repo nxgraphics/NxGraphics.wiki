@@ -1,4 +1,4 @@
-**COMPILATION ON WINDOWS ( Targeting Windows or Android )**
+**COMPILATION ON WINDOWS ( Targeting Windows or Android )**  
 You will need 
 - CMake (http://www.cmake.org). 
 - Microsoft Visual Studio 2012
