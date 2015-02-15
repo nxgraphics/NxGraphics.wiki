@@ -15,6 +15,8 @@ Windows:
 - if you are missing dinput8.lib, you should download the windows kit.
 - click generate, then open OGREDEPS.sln in Visual Studio, choose "Release", then build.
 - once compilation succeeded, right click "install" project then build, this will copy required files.
+- copy ogredeps folder to NxGraphicsDeps/src/Ogre/
+- open NxGraphicsDeps folder with cmake gui, click "configure".
 
 
 Android:
