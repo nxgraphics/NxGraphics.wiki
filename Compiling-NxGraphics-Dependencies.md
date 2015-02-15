@@ -5,8 +5,8 @@ You will need
 
 1. download latest NxGraphics source dependencies package : [here](https://github.com/nxgraphics/NxGraphics/releases)
 2. unpack NxGraphicsDeps
-3. download and copy Ogre3D source (1.9) to NxGraphicsDeps/src/Ogre ( overwrite the existing CmakeLists.txt )
- 
+3. download and copy Ogre3D source (1.9) to NxGraphicsDeps/src/Ogre   ( overwrite the existing CmakeLists.txt )   
+the path should look like NxGraphicsDeps/src/Ogre/OgreMain   
 Windows:
 - download Ogre3D dependencies : [here](https://bitbucket.org/cabalistic/ogredeps)  
 
