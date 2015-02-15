@@ -38,7 +38,8 @@ right click "install" project then build, this will copy required files to "nxde
 **Compile NxGraphics**
 - Clone NxGraphics sources to a folder.  
 - copy "nxdeps" folder to the root folder.
-- open NxGraphics folder with cmake gui, click "configure".
+- open NxGraphics folder with cmake gui, click "configure" and "generate"
+- open NxGraphicsEngine.sln in Visual studio, compile in Release mode.
 
 
 Android:
