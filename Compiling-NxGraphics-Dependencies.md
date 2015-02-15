@@ -13,6 +13,7 @@ Windows:
 - download Ogre3D dependencies : [here](https://bitbucket.org/cabalistic/ogredeps/downloads)  
 - decompress the file, and open folder with cmake gui, click "configure"
 - if you are missing dinput8.lib, you should download the windows kit.
+- if you are missing d3d9.lib you are missing the Microsoft DirectX SDK (June 2010).
 - click generate, then open OGREDEPS.sln in Visual Studio, choose "Release", then build.
 - once compilation succeeded, right click "install" project then build, this will copy required files.
 - copy ogredeps folder to NxGraphicsDeps/src/Ogre/
