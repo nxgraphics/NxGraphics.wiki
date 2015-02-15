@@ -32,6 +32,14 @@ Ogre_INSTALL_SAMPLES
 Ogre_INSTALL_TOOLS
 - re click "configure"   
 - click "generate", open NxGraphicsEngineDeps.sln solution in Visual studio, and build in release mode
-- once compilation succeeded, right click "install" project then build, this will copy required files.
+- once compilation succeeded,   
+right click "install" project then build, this will copy required files to "nxdeps" folder.
+
+**Compile NxGraphics**
+- Clone NxGraphics sources to a folder.  
+- copy "nxdeps" folder to the root folder.
+- open NxGraphics folder with cmake gui, click "configure".
+
+
 Android:
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
