@@ -8,5 +8,5 @@ You will need CMake (http://www.cmake.org).
 3. copy Ogre3D source (1.9) to NxGraphicsDeps/src/Ogre  
 Windows:
 - download Ogre3D dependencies : [here](https://bitbucket.org/cabalistic/ogredeps)  
-# Android:
+Android:
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
