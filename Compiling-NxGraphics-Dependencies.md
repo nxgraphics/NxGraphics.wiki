@@ -44,4 +44,8 @@ right click "install" project then build, this will copy required files to "nxde
 
 
 Android:
+Prerequisites:
+- unpack android ndk 32bits in a location.
+- add ANDROID_NDK environnement variable that points to this location
 - download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
+- download ogre branch 1.9 latest sources
