@@ -1,4 +1,4 @@
-**COMPILATION ON WINDOWS ( Targeting Windows or Android )**  
+**COMPILATION ON WINDOWS ( Targeting Windows   )**  
 You will need 
 - CMake (http://www.cmake.org). 
 - Microsoft Visual Studio 2012
@@ -42,10 +42,4 @@ right click "install" project then build, this will copy required files to "nxde
 - open NxGraphics folder with cmake gui, click "configure" and "generate"
 - open NxGraphicsEngine.sln in Visual studio, compile in Release mode.
 
-
-Android:
-Prerequisites:
-- unpack android 10b ndk 32bits in a location - [download here](http://dl.google.com/android/ndk/android-ndk32-r10b-windows-x86.zip) 
-- add ANDROID_NDK environnement variable that points to this location
-- download Ogre3D dependencies : [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) 
-- download ogre branch 1.9 latest sources
+ 
