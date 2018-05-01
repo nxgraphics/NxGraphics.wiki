@@ -50,7 +50,7 @@ copy file: libs/armeabi-v7a/libmysqlclient.a to folder nxdeps/lib
 **CONFIGURE THE SDK**  
 copy 'NxGraphics/Lib' to 'NxGraphics/NxGraphicsSdk/Lib'  
 copy 'NxGraphics/nxdeps' to 'NxGraphics/NxGraphicsSdk/nxdeps'  
-copy folders NxDevice, NxMocap, NxGraphics, NxVideo, NxNetwork, NxSound and delete all '.cpp' files
+copy folders NxDevice, NxMocap, NxGraphics, NxVideo, NxNetwork, NxSound  TO NxGraphicsSdk and then delete all '.cpp' files inside   
 
 **BUILD THE SAMPLES**   
 3. `cd NxGraphics/NxGraphicsSdk/NxSamples`, then `cd your sample` then `ndk-build`   
