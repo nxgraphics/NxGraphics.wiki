@@ -47,8 +47,12 @@ copy file: libs/armeabi-v7a/libmysqlclient.a to folder nxdeps/lib
 `>> cmake -G"NMake Makefiles" -DCMAKE_TOOLCHAIN_FILE=cmake\android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_NATIVE_API_LEVEL=18`   
 `>>nmake`  
 
+**CONFIGURE THE SDK**  
+copy 'NxGraphics/Lib' to 'NxGraphics/NxGraphicsSdk/Lib'  
+copy 'NxGraphics/nxdeps' to 'NxGraphics/NxGraphicsSdk/nxdeps'  
+
 **BUILD THE SAMPLES**   
-3. `cd NxGraphicsSdk/NxSamples`, then `cd your sample` then `ndk-build`   
+3. `cd NxGraphics/NxGraphicsSdk/NxSamples`, then `cd your sample` then `ndk-build`   
 
 
 
