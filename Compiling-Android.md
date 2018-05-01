@@ -44,5 +44,8 @@ then **nxdeps** folder will contain all the required headers and libs.
 `>> cmake -G"NMake Makefiles" -DCMAKE_TOOLCHAIN_FILE=cmake\android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_NATIVE_API_LEVEL=18`   
 `>>nmake`  
 
+**BUILD THE SAMPLES**   
+3. `cd NxSamples`, then `ndk-build`
+
 
 
