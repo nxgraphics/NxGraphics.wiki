@@ -57,7 +57,7 @@ copy folders NxDevice, NxMocap, NxGraphics, NxVideo, NxNetwork, NxSound  TO NxGr
 nb: if you are missing libFreeImage etc you should copy them from 'nxdeps/lib/armeabi-v7a' to nxdeps/lib   
 if you get an error: libzziplib.a missing, just rename nxdeps/lib/libzzip.a   to nxdeps/lib/libzziplib.a   
 
-NB: originally the project where made for Eclipse, but google drop out the support af ADT plugin, do now you should import then via android studio : "Import project ( ADT )".   
+NB: originally the projects were made for Eclipse, but google drop out the support of ADT plugin, so now you should import them via android studio : "Import project ( ADT )".   
 If you get an gradle error: update the version in the android studio copied folder:   
 your folder \gradle\wrapper\gradle-wrapper.properties , change to 'gradle-4.1-all.zip'
 
