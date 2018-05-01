@@ -13,4 +13,17 @@ NDK: add to your environment variables: ANDROID_NDK with the path of your ndk in
 1. download latest NxGraphics source **dependencies** package : [here](https://github.com/nxgraphics/NxGraphics/releases)
 2. unpack NxGraphicsDeps
 3. copy and overwrite Ogre source to NxGraphicsDeps/src/Ogre  ( overwrite the existing CmakeLists.txt )  
-the path should look like NxGraphicsDeps/src/Ogre/OgreMain   
+the path should look like NxGraphicsDeps/src/Ogre/OgreMain  
+4. copy Ogre android dependencies folder to NxGraphicsDeps/src/Ogre/OgreMain/AndroidDependencies
+5. in NxGraphicsDeps/src/Ogre/Cmakelists.txt, comment out samples AND AndroidJNI :
+
+`# Setup samples`
+`#add_subdirectory(Samples)`
+
+`#Add android JNI binding`
+`#if(ANDROID)`
+`#include(toolchain/AndroidJNI)`
+`#endif()`
+
+
+
