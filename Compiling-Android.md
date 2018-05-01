@@ -36,6 +36,8 @@ the path should look like NxGraphicsDeps/src/Ogre/OgreMain
 `>> nmake install`  
 
 then **nxdeps** folder will contain all the required headers and libs.
+**NOTES:**  
+copy file: libs/armeabi-v7a/libmysqlclient.a to folder nxdeps/lib
 
 **BUILD NXGRAPHICS**   
 1. Clone NxGraphics sources to a folder.
