@@ -1,1 +1,17 @@
-dfgd
+**COMPILATION ON ANDROID**  
+You will need 
+- CMake (http://www.cmake.org). specific version 3.0.2 ( [here](https://cmake.org/files/v3.0/cmake-3.0.2-win32-x86.zip) )
+- Microsoft Visual Studio 2012 or superior - with nmake available
+- Android ndk version - specific version 10b ndk 32bits ( [here](http://dl.google.com/android/ndk/android-ndk32-r10b-windows-x86.zip) )  
+- Ogre sources - specific version 1.9 ( [here](https://bitbucket.org/sinbad/ogre/get/v1-9-0.zip) )  
+- Ogre android dependencies - specific version ( [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) )
+
+**Notes:  **
+CMAKE: add cmake 'bin' folder to your 'PATH' environment variable.
+NDK: add to your environment variables: ANDROID_NDK with the path of your ndk installation
+
+
+1. download latest NxGraphics source **dependencies** package : [here](https://github.com/nxgraphics/NxGraphics/releases)
+2. unpack NxGraphicsDeps
+3. copy and overwrite Ogre source to NxGraphicsDeps/src/Ogre  ( overwrite the existing CmakeLists.txt )  
+the path should look like NxGraphicsDeps/src/Ogre/OgreMain   
