@@ -17,13 +17,13 @@ the path should look like NxGraphicsDeps/src/Ogre/OgreMain
 4. copy Ogre android dependencies folder to NxGraphicsDeps/src/Ogre/OgreMain/AndroidDependencies
 5. in NxGraphicsDeps/src/Ogre/Cmakelists.txt, comment out samples AND AndroidJNI :
 
-`# Setup samples`
-`#add_subdirectory(Samples)`
+`# Setup samples`  
+`#add_subdirectory(Samples)`  
 
-`#Add android JNI binding`
-`#if(ANDROID)`
-`#include(toolchain/AndroidJNI)`
-`#endif()`
+`#Add android JNI binding`  
+`#if(ANDROID)`  
+`#include(toolchain/AndroidJNI)`  
+`#endif()`  
 
 
 
