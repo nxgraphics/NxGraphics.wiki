@@ -6,7 +6,7 @@ You will need
 - Ogre sources - specific version 1.9 ( [here](https://bitbucket.org/sinbad/ogre/get/v1-9-0.zip) )  
 - Ogre android dependencies - specific version ( [here](http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download) )
 
-**Notes:  **
+**Notes:**  
 CMAKE: add cmake 'bin' folder to your 'PATH' environment variable.
 NDK: add to your environment variables: ANDROID_NDK with the path of your ndk installation
 
