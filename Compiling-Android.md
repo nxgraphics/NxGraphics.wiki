@@ -50,9 +50,12 @@ copy file: libs/armeabi-v7a/libmysqlclient.a to folder nxdeps/lib
 **CONFIGURE THE SDK**  
 copy 'NxGraphics/Lib' to 'NxGraphics/NxGraphicsSdk/Lib'  
 copy 'NxGraphics/nxdeps' to 'NxGraphics/NxGraphicsSdk/nxdeps'  
+copy folders NxDevice, NxMocap, NxGraphics, NxVideo, NxNetwork, NxSound and delete all '.cpp' files
 
 **BUILD THE SAMPLES**   
 3. `cd NxGraphics/NxGraphicsSdk/NxSamples`, then `cd your sample` then `ndk-build`   
+nb: if you are missing libFreeImage etc you should copy them from 'nxdeps/lib/armeabi-v7a' to nxdeps/lib   
+if you get an error: libzziplib.a missing, just rename nxdeps/lib/libzzip.a   to nxdeps/lib/libzziplib.a
 
 
 
