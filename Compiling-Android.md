@@ -8,7 +8,8 @@ You will need
 
 **Notes:**  
 **CMAKE**: add cmake 'bin' folder to your 'PATH' environment variable.  
-**NDK**: add to your environment variables: ANDROID_NDK with the path of your ndk installation  
+**NDK**: add a environment variable: ANDROID_NDK with the path of your ndk installation  
+**NDK**: add the path of your NDK install to environment variable 'PATH'   
 
 **BUILD DEPENDENCIES**  
 1. download latest NxGraphics source **dependencies** package : [here](https://github.com/nxgraphics/NxGraphics/releases)
