@@ -39,9 +39,9 @@ then **nxdeps** folder will contain all the required headers and libs.
 1. Clone NxGraphics sources to a folder.
 2. copy "nxdeps" folder to the root folder.   ( NxGraphics/nxdeps )
 3. build nxgraphics:  
-`>> cmake -G"NMake Makefiles" -DCMAKE_TOOLCHAIN_FILE=cmake\android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_NATIVE_API_LEVEL=18`
 
-`>>nmake`
+`>> cmake -G"NMake Makefiles" -DCMAKE_TOOLCHAIN_FILE=cmake\android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_NATIVE_API_LEVEL=18  
+>>nmake`
 
 
 
