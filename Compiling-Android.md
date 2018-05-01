@@ -46,7 +46,7 @@ then **nxdeps** folder will contain all the required headers and libs.
 `>>nmake`  
 
 **BUILD THE SAMPLES**   
-3. `cd NxSamples`, then `ndk-build`
+3. `cd NxGraphicsSdk:NxSamples`, then `cd your sample` then `ndk-build`   
 
 
 
