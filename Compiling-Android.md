@@ -25,8 +25,7 @@ the path should look like NxGraphicsDeps/src/Ogre/OgreMain
 `#include(toolchain/AndroidJNI)`  
 `#endif()`  
 
-
-6. open a **developer command prompt for visual studio** in administrator mode ( for the **nmake** command )
+6. open a **developer command prompt for visual studio** in administrator mode ( for the **nmake** command )  
 `>> cd NxGraphicsDeps`  
 `>> cmake -G"NMake Makefiles" -DCMAKE_TOOLCHAIN_FILE=cmake\android.toolchain.cmake -DOGRE_DEPENDENCIES_DIR=src/Ogre/AndroidDependencies -DANDROID_ABI=armeabi-v7a -DANDROID_NATIVE_API_LEVEL=18`  
 `>> repeat the last command again`  
