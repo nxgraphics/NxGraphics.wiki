@@ -16,7 +16,7 @@ You will need
 2. unpack NxGraphicsDeps
 3. copy and overwrite Ogre source to NxGraphicsDeps/src/Ogre  ( overwrite the existing CmakeLists.txt )  
 the path should look like NxGraphicsDeps/src/Ogre/OgreMain  
-4. copy Ogre android dependencies folder to NxGraphicsDeps/src/Ogre/OgreMain/AndroidDependencies
+4. copy Ogre android dependencies folder to Ogre folder ( ex: NxGraphicsDeps/src/Ogre/AndroidDependencies )
 5. in NxGraphicsDeps/src/Ogre/Cmakelists.txt, comment out samples AND AndroidJNI :
 
 `# Setup samples`  
