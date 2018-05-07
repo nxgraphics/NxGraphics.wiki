@@ -38,7 +38,8 @@ the path should look like NxGraphicsDeps/src/Ogre/OgreMain
 then **nxdeps** folder will contain all the required headers and libs.   
 **NOTES:**    
 copy file: libs/armeabi-v7a/libmysqlclient.a to folder nxdeps/lib    
-copy all files from /src/Ogre/AndroidDependencies/lib/armeabi-v7a to nxdeps/lib
+copy all files from /src/Ogre/AndroidDependencies/lib/armeabi-v7a to nxdeps/lib   
+then rename: libzzip.a in libzziplib.a
 
 **BUILD NXGRAPHICS**   
 1. Clone NxGraphics sources to a folder.
