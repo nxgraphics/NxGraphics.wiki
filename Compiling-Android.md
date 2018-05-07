@@ -48,9 +48,7 @@ copy file: libs/armeabi-v7a/libmysqlclient.a to folder nxdeps/lib
 `>>nmake`  
 
 **CONFIGURE THE SDK**  
-copy 'NxGraphics/Lib' to 'NxGraphics/NxGraphicsSdk/Lib'  
-copy 'NxGraphics/nxdeps' to 'NxGraphics/NxGraphicsSdk/nxdeps'  
-copy folders NxDevice, NxMocap, NxGraphics, NxVideo, NxNetwork, NxSound  TO NxGraphicsSdk and then delete all '.cpp' files inside   
+double click: BuildSdkAndroid.bat  
 
 **BUILD THE SAMPLE**   
 3. `cd NxGraphics/NxGraphicsSdk/NxSamples`, then `cd your sample` then `ndk-build`   
