@@ -12,7 +12,7 @@ You will need
 **NDK**: add the path of your NDK install to environment variable 'PATH'   
 
 **BUILD DEPENDENCIES**  
-1. download latest NxGraphics source **dependencies** package : [here](https://github.com/nxgraphics/NxGraphics/releases)
+1. download latest NxGraphics source **dependencies** package NxGraphicsDeps_17_01_2016.zip : [here](https://github.com/nxgraphics/NxGraphics/releases)
 2. unpack NxGraphicsDeps
 3. copy and overwrite Ogre source to NxGraphicsDeps/src/Ogre  ( overwrite the existing CmakeLists.txt )  
 the path should look like NxGraphicsDeps/src/Ogre/OgreMain  
